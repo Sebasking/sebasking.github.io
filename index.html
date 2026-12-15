@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sebastian King, full-stack engineer</title>
+  <meta name="description" content="Sebastian King is a senior full-stack engineer in New York who builds with Elixir, Phoenix, Ash, React and Next.js.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="mark" href="#">SK</a>
+    <nav aria-label="Sections">
+      <a href="#built">Projects</a>
+      <a href="#work">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <p class="sticker" aria-hidden="true">Open to senior roles <br>NYC or remote</p>
+      <h1>Sebastian King builds software that ships, and keeps running after it does.</h1>
+      <p class="lede">I'm a full-stack engineer in New York with ten years across fintech, agtech, travel and edtech. Most days that means Elixir, Phoenix and Ash on the backend and React or Next.js in front of it. On nights and weekends I build products for the Caribbean diaspora I grew up in.</p>
+      <ul class="links">
+        <li><a class="button" href="resume.pdf">Download résumé</a></li>
+        <li><a href="https://github.com/sebasking">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/sebastiantking">LinkedIn</a></li>
+        <li><a href="mailto:sebasking@gmail.com">Email</a></li>
+      </ul>
+    </section>
+
+    <section id="built" class="built" aria-labelledby="built-h">
+      <h2 id="built-h">Things I've built on my own</h2>
+
+      <article class="feature">
+        <div class="feature-text">
+          <h3><a href="https://sendithome.net">SendItHome</a></h3>
+          <p class="status live">Live at sendithome.net</p>
+          <p>A directory of Caribbean barrel shippers, so families sending goods home can find someone they trust. My family ran a barrel shipping business out of Brooklyn, and this started with their contacts.</p>
+          <p>Shippers can claim their listing. QR stickers on barrels log a scan, then send people to the shipper's page. I run it as a small business, Send It Home LLC.</p>
+          <p class="stack">Elixir, Ash Framework, Phoenix LiveView, Postgres, Fly.io</p>
+        </div>
+        <figure class="feature-shot">
+          <!-- Swap in a real screenshot: images/sendithome.png -->
+          <div class="placeholder">Screenshot of sendithome.net</div>
+        </figure>
+      </article>
+
+      <ul class="more">
+        <li>
+          <h3>BeforeYouBid</h3>
+          <p class="status">In progress</p>
+          <p>Every NYC sheriff and marshal car auction in one place. It parses the city's auction PDFs, decodes each VIN through the NHTSA API, and walks first-time buyers through what "as-is" really means. Paid alerts tell you when a car you'd want comes up.</p>
+          <p class="stack">Elixir, Phoenix, Ash, Oban</p>
+        </li>
+        <li>
+          <h3><a href="https://pikny.store">Pikny</a></h3>
+          <p class="status">Waitlist open</p>
+          <p>A gift registry for Caribbean families, built around the milestones the big registries skip. The waitlist page runs on GitHub Pages.</p>
+          <p class="stack">Static site, affiliate integrations</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="work" class="work" aria-labelledby="work-h">
+      <h2 id="work-h">Where I've worked</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">2025–2026</p>
+          <div>
+            <h3>BitGo</h3>
+            <p>Built custody and payment-rail APIs for Singapore and India, daily bank reconciliation on Oban, Kafka event orchestration, and Ash and LiveView admin tools for compliance and risk teams. On the on-call rotation.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2024</p>
+          <div>
+            <h3>Lonely Planet</h3>
+            <p>Led the team's move to Elixir and onboarded engineers new to it. Built an event ingestion pipeline on AWS EventBridge and shipped front-end work in React and Next.js.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2021–2023</p>
+          <div>
+            <h3>Bowery Farming</h3>
+            <p>Elixir services handling telemetry from about 3,000 devices across three indoor farms. Wrote Nerves firmware for custom hardware and moved our clustering from Elastic Beanstalk to Nomad.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2018–2020</p>
+          <div>
+            <h3>Flatiron School</h3>
+            <p>Built Learn, the school's Rails learning platform, plus an in-browser IDE on Docker and Elixir. Split the monolith into services over gRPC and RabbitMQ.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2015–2017</p>
+          <div>
+            <h3>Foursquare</h3>
+            <p>Consumer product work in Scala and React, and a new service to launch a B2B attribution product on MongoDB and Redshift.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="tools" aria-labelledby="tools-h">
+      <h2 id="tools-h">What I reach for</h2>
+      <p>Elixir, Phoenix, LiveView, Ash, Oban and Postgres for most backends. TypeScript, React and Next.js on the front end. Kafka, Redis, AWS and Fly.io in production. I write tests first, and I use Claude Code every day for prototyping and large refactors, with review as the bar for what merges.</p>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <h2>Say hello</h2>
+    <p>I'm looking for a senior full-stack role, in New York, remote, or somewhere worth moving to.</p>
+    <p class="big-link"><a href="mailto:sebasking@gmail.com">sebasking@gmail.com</a></p>
+    <p class="small">© 2026 Sebastian King</p>
+  </footer>
+</body>
+</html>
