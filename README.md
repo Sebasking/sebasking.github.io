@@ -9,8 +9,6 @@ Search `index.html` for these placeholders and replace them:
 - `YOUR-GITHUB`: your GitHub username
 - `you@example.com` (twice): the email you want public
 - `resume.pdf`: drop your résumé PDF in this folder with that name
-- The SendItHome screenshot: save one as `images/sendithome.png`, then replace the `<div class="placeholder">` with
-  `<img src="images/sendithome.png" alt="The SendItHome shipper directory">`
 
 Your phone number and street address are deliberately left off. Keep them on the PDF only, if anywhere.
 
